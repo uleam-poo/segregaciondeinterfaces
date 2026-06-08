@@ -1,0 +1,13 @@
+{
+  "name": "interface-segregation-principle",
+  "version": "1.0.0",
+  "description": "Ejemplo del principio de segregación de interfaces (ISP) en SOLID",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
